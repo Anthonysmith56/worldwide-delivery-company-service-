@@ -1,3 +1,1 @@
-# worldwide-delivery-company-service-
-Delivery service company 
-Location {Toronto, etc}
+GlobalReach International Parcel Services Ltd 
